@@ -99,22 +99,21 @@ loads was all constrained by the magazine size to 2.260".
 With my rifle (an MRA Renegade), I can expect a mean radius of about 0.27 milliradians (just shy of 1 MOA), regardless
 of the load.
 
-
-| Projectile Name                                                                                                 | Powder Name  | Weight (grains) | Velocity (fps) | Mean Radius  | Notes                   |
-|:----------------------------------------------------------------------------------------------------------------|:-------------|:---------------:|:--------------:|:------------:|:------------------------|
-| [62gr Barnes Varmint Grenade](https://barnesbullets.com/0-243-6mm-varmint-grenade-fb/)                          | BL-C(2)      |      26.0       |      2949      |              |                         |
-|                                                                                                                 | IMR 8208 XBR |      26.4       |      2960      |              |                         |
-| **[75gr Speer HP #1205](https://www.speer.com/bullets/rifle-bullets/varmint-hollow-point-bullet/19-1205.html)** | **BL-C(2)**  |    **27.3**     |    **2789**    |   0.29 mil   |                         |
-| **[75gr Hornady V-MAX](https://www.hornady.com/bullets/rifle/6mm-243-75-gr-v-max#!/)**                          | **BL-C(2)**  |    **27.3**     |    **2798**    |   0.24 mil   |                         |
-|                                                                                                                 | IMR 8208 XBR |      26.0       |      2909      |              |                         |
-| [80gr Barnes TTSX](https://barnesbullets.com/0-243-6mm-ttsx-80-gr-bt/)                                          | IMR 8208 XBR |      23.0       |      2472      |              |                         |
-|                                                                                                                 | BL-C(2)      |      25.2       |      2429      |              |                         |
-|                                                                                                                 | BL-C(2)      |      26.5       |      2637      |              |                         |
-|                                                                                                                 | IMR 8208 XBR |      27.0       |      2643      | 0.22 mil (?) |                         |
-| [Berger 87gr VLD hunting bullets](https://bergerbullets.com/product/6-mm-87-grain-very-low-drag-vld-hunting/)   | BL-C(2)      |      24.2       |      2399      |              | Doesn't seat very well. |
-| **[90gr Hornady ELD-X](https://www.hornady.com/bullets/rifle/6mm-.243-90-gr-eld-x#!/)**                         | **BL-C(2)**  |    **24.2**     |    **2363**    |   0.24 mil   |                         |
-| [95gr Nosler Partition](https://www.nosler.com/6mm-95gr-partition-50ct.html)                                    | BL-C(2)      |      25.2       |      2330      |              |                         |
-|                                                                                                                 | BL-C(2)      |      26.5       |      2435      |              |                         |
+| Projectile Name                                                                                                 | Powder Name  | Weight (grains) | Velocity (fps) | Mean Radius | Notes                   |
+|:----------------------------------------------------------------------------------------------------------------|:-------------|:---------------:|:--------------:|:-----------:|:------------------------|
+| [62gr Barnes Varmint Grenade](https://barnesbullets.com/0-243-6mm-varmint-grenade-fb/)                          | BL-C(2)      |      26.0       |      2949      |             |                         |
+|                                                                                                                 | IMR 8208 XBR |      26.4       |      2960      |             |                         |
+| **[75gr Speer HP #1205](https://www.speer.com/bullets/rifle-bullets/varmint-hollow-point-bullet/19-1205.html)** | **BL-C(2)**  |    **27.3**     |    **2789**    |  0.29 mil   |                         |
+| **[75gr Hornady V-MAX](https://www.hornady.com/bullets/rifle/6mm-243-75-gr-v-max#!/)**                          | **BL-C(2)**  |    **27.3**     |    **2798**    |  0.24 mil   |                         |
+|                                                                                                                 | IMR 8208 XBR |      26.0       |      2909      |             |                         |
+| [80gr Barnes TTSX](https://barnesbullets.com/0-243-6mm-ttsx-80-gr-bt/)                                          | IMR 8208 XBR |      23.0       |      2472      |  0.22 mil   |                         |
+|                                                                                                                 | BL-C(2)      |      25.2       |      2429      |             |                         |
+|                                                                                                                 | BL-C(2)      |      26.5       |      2637      |             |                         |
+|                                                                                                                 | IMR 8208 XBR |      27.0       |      2643      |             |                         |
+| [Berger 87gr VLD hunting bullets](https://bergerbullets.com/product/6-mm-87-grain-very-low-drag-vld-hunting/)   | BL-C(2)      |      24.2       |      2399      |             | Doesn't seat very well. |
+| **[90gr Hornady ELD-X](https://www.hornady.com/bullets/rifle/6mm-.243-90-gr-eld-x#!/)**                         | **BL-C(2)**  |    **24.2**     |    **2363**    |  0.24 mil   |                         |
+| [95gr Nosler Partition](https://www.nosler.com/6mm-95gr-partition-50ct.html)                                    | BL-C(2)      |      25.2       |      2330      |             |                         |
+|                                                                                                                 | BL-C(2)      |      26.5       |      2435      |             |                         |
 
 ### 75gr Projectiles
 
