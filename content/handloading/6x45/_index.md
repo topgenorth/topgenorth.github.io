@@ -253,8 +253,17 @@ Vortex designed around a 55gr .223 Remington load. These distances also assume a
 | 3rd mark (12.5 MOA)                     |   510 m    |     420 m     |      445 m       |   445 m    |
 | Top of the thick lower post (35 MOA)    |   830 m    |     635 m     |      730 m       |   740 m    |
 
+Closer than the zero, the bullets hit a bit above the crosshair, partway up the vertical line. The close-up in the diagram
+shows where:
+
+| Point of impact | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
+|:----------------|:----------:|:-------------:|:----------------:|:----------:|
+| At 50 m         | 0.3 MOA high | 0.8 MOA high | 1.3 MOA high   | 1.6 MOA high |
+| At 100 m        | 1.2 MOA high | 1.5 MOA high | 1.8 MOA high   | 2.0 MOA high |
+
 * The distances are calculated with the same assumptions as the drop chart, including a sight 2.5" above the bore, and
   rounded to the nearest 5 m. Confirm them at the range.
+* The 50 m impacts depend the most on the height of the sight. If it sits 2.8" above the bore, they are about 0.4 MOA lower.
 * The top tip doesn't line up with any distance. With a 175 m zero, none of these bullets get more than about 2.1 MOA
   above the line of sight.
 * The distances for the lower post are rough. By then the bullets have slowed to near or below the speed of sound, where
