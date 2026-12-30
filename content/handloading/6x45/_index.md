@@ -187,5 +187,5 @@ The 80gr Barnes TTSX will drop below 1000 ft-lbs of energy somewhere before 100 
 1900 fps for reliable expansion. Going by the ShotMarker velocities above, the projectile will drop below that somewhere
 around 200 m. At 300 m, it is moving at about 1721 fps with 526 foot-lbs of energy.
 
-Based on these numbers, I'd feel comfortable using the 80gr Barnes TTSX for hunting. The 90gr Hornady ELD-X seems doable
-as well, but perhaps not as much margin for error as the Barnes.
+Based on these numbers, I'd feel comfortable using the 80gr Barnes TTSX for hunting inside of about 200 m. The 90gr
+Hornady ELD-X seems doable as well.
