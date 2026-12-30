@@ -211,6 +211,30 @@ The 200 m and 300 m velocities are within about 20 fps. At 100 m the Barnes and 
 so their real drop may be more than shown. There are no recorded velocities past 300 m to check against, so the numbers
 out there are the least certain.
 
+### Holds with a Vortex Strike Eagle
+
+The scope on this rifle is a Vortex Strike Eagle 1-6x24, which has a BDC (bullet drop compensating) reticle. The
+marks on it are laid out for .223 Remington, so they don't fall at even distances with 6x45mm. This diagram shows the
+distance that each mark works out to with a 175 m zero.
+
+![BDC hold distances for four 6x45mm loads with a 175 m zero, as listed in the table below](bdc-holds.png)
+
+| Mark                | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
+|:--------------------|:----------:|:-------------:|:----------------:|:----------:|
+| Centre dot          |   175 m    |     175 m     |      175 m       |   175 m    |
+| 1st mark (2.4 MOA)  |   265 m    |     245 m     |      240 m       |   240 m    |
+| 2nd mark (5.6 MOA)  |   355 m    |     310 m     |      315 m       |   315 m    |
+| 3rd mark (9.5 MOA)  |   450 m    |     380 m     |      395 m       |   390 m    |
+| 4th mark (14.6 MOA) |   550 m    |     445 m     |      480 m       |   480 m    |
+
+* The distances are calculated with the same assumptions as the drop chart and rounded to the nearest 5 m. Confirm them
+  at the range.
+* The marks only match these distances at 6x, because the reticle is in the second focal plane.
+* The positions of the marks come from
+  [Vortex's reticle manual](https://www.opticsplanet.com/i/pdf/opplanet-vortex-strike-eagle-1-6x24-ar-bdc-reticle-moa-se-1624-1-pdf.pdf).
+  The AR-BDC, AR-BDC2, and AR-BDC3 versions of the reticle all put them in the same place.
+* These are aiming points, not suggested hunting distances.
+
 ### 75gr Projectiles
 
 It seems that 75gr is a good weight for target shooting (and probably varminting as well). These projectiles seat nicely
