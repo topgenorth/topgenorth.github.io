@@ -221,14 +221,17 @@ distance that each mark works out to with a 175 m zero.
 
 | Mark                                 | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
 |:-------------------------------------|:----------:|:-------------:|:----------------:|:----------:|
+| Top tip of the bar (1 MOA high)      | 70 and 120 m | 55 and 135 m | 45 and 140 m  | 40 and 145 m |
 | Main crosshair                       |   175 m    |     175 m     |      175 m       |   175 m    |
 | 1st mark (2.4 MOA)                   |   265 m    |     245 m     |      240 m       |   240 m    |
 | 2nd mark (5.6 MOA)                   |   355 m    |     310 m     |      315 m       |   315 m    |
 | 3rd mark (9.5 MOA)                   |   450 m    |     380 m     |      395 m       |   390 m    |
-| 4th mark, tip of the bar (14.6 MOA)  |   550 m    |     445 m     |      480 m       |   480 m    |
+| 4th mark, bottom tip (14.6 MOA)      |   550 m    |     445 m     |      480 m       |   480 m    |
 
 * The distances are calculated with the same assumptions as the drop chart and rounded to the nearest 5 m. Confirm them
   at the range.
+* The top tip has two distances because the bullet rises through that height and later falls back through it. In between,
+  it is slightly higher than the tip.
 * The marks only match these distances at 6x, because the reticle is in the second focal plane.
 * The positions of the marks come from
   [Vortex's AR-BDC reticle manual](https://www.opticsplanet.com/i/pdf/opplanet-vortex-strike-eagle-1-6x24-ar-bdc-reticle-moa-se-1624-1-pdf.pdf).
