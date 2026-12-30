@@ -144,7 +144,7 @@ radius of the Speer wasn't much worse than the V-MAX, and that the Speer had a s
 
 ### 90gr Hornady ELD-X
 
-![90gr Hornady ELD-X](90gr-HornadyELDX-27_2grBLC2.png)
+![90gr Hornady ELD-X](90gr-HornadyELDX-24_2grBLC2.png)
 
 At about 100 m, ShotMarker reported a velocity of 2089 fps, about 872 ft-lbs of energy.
 
