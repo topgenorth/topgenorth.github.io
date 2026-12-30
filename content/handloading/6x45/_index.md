@@ -128,7 +128,7 @@ results in the following screenshots:
 |                                  75gr Hornady V-MAX                                  |                                   75gr Speer HP                                    |
 |:------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------:|
 |        ![75gr Hornady VMAX, 27_3gr BL-C(2)](75grHornadyVMAX-27_3grBLC2-2.jpg)        |           ![75gr Speer HP, 27_3gr BL-C(2)](75grSpeerHP-27_3grBLC2-2.jpg)           |
-| At 200m, ShotMarker reported a velocity of 2238 fps. This is 834 foot-lbs of energy. | At 200m, ShotMarker reported a velocity of 1902 fps, about 602 foot-lbs of energy. |
+| At 200m, ShotMarker reported a velocity of 2238 fps. This is 834 foot-lbs of energy. | At 200m, ShotMarker reported a velocity of 1909 fps, about 607 foot-lbs of energy. |
 
 There are a lot of numbers there, but to me the important one is the mean radius. It was interesting to me that the mean
 radius on the Speer wasn't much worse than the V-MAX, and that the Speer had a slightly better overall group size.
@@ -138,7 +138,7 @@ radius on the Speer wasn't much worse than the V-MAX, and that the Speer had a s
 |                   100m                   |                    300m                     |
 |:----------------------------------------:|:-------------------------------------------:|
 |    ![80grBarnes.png](80grBarnes.png)     | ![80grBarnes-300m.png](80grBarnes-300m.png) |
-| At 100m, we have 709 foot-lbs of energy. |           526 foot-lbs of energy.           |
+| At 100m, we have 790 foot-lbs of energy. |           526 foot-lbs of energy.           |
 
 ### 90gr Hornady ELD-X
 
@@ -183,8 +183,9 @@ If we consider the 90gr Hornady ELD-X, it has < 1000 ft-lbs of energy somewhere 
 projectile should be traveling at least 1600 fps to reliably expand. At about 300 m, the projectile will be moving at
 about 1689 fps with about 570 foot-lbs of energy.
 
-The 80gr Barnes TTSX will drop below 1000 ft-lbs of energy somewhere around 150 m. Barnes recommends a velocity of about
-1900 fps for reliable expansion. At 450 m, the projectile will be moving at about 1925 fps with 658 foot-lbs of energy.
+The 80gr Barnes TTSX will drop below 1000 ft-lbs of energy somewhere before 100 m. Barnes recommends a velocity of about
+1900 fps for reliable expansion. Going by the ShotMarker velocities above, the projectile will drop below that somewhere
+around 200 m. At 300 m, it is moving at about 1721 fps with 526 foot-lbs of energy.
 
-Based on these numbers, I'd feel comfortable using the 80gr Barnes TTSX for hunting. The 90gr Hornady ELD-X seems doable
-as well, but perhaps not as much margin for error as the Barnes.
+Based on these numbers, I'd feel comfortable using the 80gr Barnes TTSX for hunting inside of about 200 m. The 90gr
+Hornady ELD-X seems doable as well.
