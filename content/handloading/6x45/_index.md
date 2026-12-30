@@ -214,10 +214,26 @@ out there are the least certain.
 ### Holds with a Vortex Strike Eagle
 
 The scope on this rifle is a Vortex Strike Eagle 1-6x24 with the AR-BDC (bullet drop compensating) reticle. The marks on
-it are laid out for .223 Remington, so they don't fall at even distances with 6x45mm. This diagram shows the
-distance that each mark works out to with a 175 m zero.
+it are laid out for .223 Remington, so they don't fall at even distances with 6x45mm. These diagrams show the
+distance that each mark works out to with a 175 m zero, with the scope at 4x and at 6x.
 
-![AR-BDC hold distances for four 6x45mm loads with a 175 m zero, as listed in the table below](bdc-holds.png)
+{{< side-by-side >}}
+![AR-BDC hold distances at 4x for four 6x45mm loads with a 175 m zero, as listed in the first table below](bdc-holds-4x.png)
+![AR-BDC hold distances at 6x for four 6x45mm loads with a 175 m zero, as listed in the second table below](bdc-holds-6x.png)
+{{< /side-by-side >}}
+
+**At 4x**
+
+| Mark                                 | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
+|:-------------------------------------|:----------:|:-------------:|:----------------:|:----------:|
+| Top tip of the bar (1.5 MOA high)    |   never    | 70 and 105 m  |  55 and 120 m    | 50 and 125 m |
+| Main crosshair                       |   175 m    |     175 m     |      175 m       |   175 m    |
+| 1st mark (3.6 MOA)                   |   300 m    |     270 m     |      270 m       |   270 m    |
+| 2nd mark (8.4 MOA)                   |   425 m    |     360 m     |      375 m       |   370 m    |
+| 3rd mark (14.25 MOA)                 |   545 m    |     440 m     |      475 m       |   475 m    |
+| 4th mark, bottom tip (21.9 MOA)      |   670 m    |     525 m     |      580 m       |   585 m    |
+
+**At 6x**
 
 | Mark                                 | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
 |:-------------------------------------|:----------:|:-------------:|:----------------:|:----------:|
@@ -231,9 +247,12 @@ distance that each mark works out to with a 175 m zero.
 * The distances are calculated with the same assumptions as the drop chart and rounded to the nearest 5 m. Confirm them
   at the range.
 * The top tip has two distances because the bullet rises through that height and later falls back through it. In between,
-  it is slightly higher than the tip.
-* The marks only match these distances at 6x, because the reticle is in the second focal plane.
-* The positions of the marks come from
+  it is slightly higher than the tip. At 4x the V-MAX never gets as high as the tip.
+* The distances change with the magnification because the reticle is in the second focal plane. At 4x, each mark covers
+  1.5 times as much drop as it does at 6x. The main crosshair stays at 175 m at any magnification.
+* The 4x distances rely on the scope being set to exactly 4x, so they are less certain than the ones at 6x, where the
+  dial stops.
+* The 6x positions of the marks come from
   [Vortex's AR-BDC reticle manual](https://www.opticsplanet.com/i/pdf/opplanet-vortex-strike-eagle-1-6x24-ar-bdc-reticle-moa-se-1624-1-pdf.pdf).
 * These are aiming points, not suggested hunting distances.
 
