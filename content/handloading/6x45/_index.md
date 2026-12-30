@@ -131,6 +131,50 @@ mean radius (the average distance of the shots from the centre of the group) of 
 | [95gr Nosler Partition](https://www.nosler.com/6mm-95gr-partition-50ct.html)                                    | BL-C(2)      |      25.2       |      2330      |             |                         |
 |                                                                                                                 | BL-C(2)      |      26.5       |      2435      |             |                         |
 
+### Drop charts
+
+The sections below include a drop chart for four of these loads. The drop is calculated, not measured, so treat the
+charts as a starting point and confirm them at the range before relying on them. The assumptions are:
+
+* A 50 m zero, with the sight 2.5" above the bore.
+* Air at 10 °C and 760 m of elevation.
+* The muzzle velocities from the table above. For the Barnes, that is the 23.0 gr IMR 8208 XBR load.
+* Published ballistic coefficients (BC): [G1 0.330](https://www.powdervalley.com/product/hornady-243-6mm-75-gr-vmax-100)
+  for the V-MAX,
+  [G1 0.192](https://reloadingdata.speer.com/downloads/speer/reloading-pdfs/rifle/6mm_Creedmoor_75.pdf) for the Speer,
+  [G1 0.331](https://budgetshootersupply.ca/product/barnes-6mm-243-80gr-lead-free-ttsx-bullets-50bx/) for the Barnes, and
+  [G7 0.202](https://www.hornady.com/bc) for the ELD-X. Speer's product page lists 0.234 for its bullet, but the 0.192
+  in its load data is a much better match for the velocity I recorded at 200 m.
+
+The table shows the bullet path relative to the line of sight, in centimetres. Negative numbers are low.
+
+| Distance | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
+|:--------:|:----------:|:-------------:|:----------------:|:----------:|
+|   50 m   |     0      |       0       |        0         |     0      |
+|  100 m   |     3      |       2       |        2         |     1      |
+|  150 m   |     1      |       0       |        -2        |     -3     |
+|  200 m   |     -5     |      -9       |       -12        |    -14     |
+|  250 m   |    -17     |      -25      |       -29        |    -32     |
+|  300 m   |    -34     |      -50      |       -54        |    -57     |
+|  350 m   |    -58     |      -87      |       -87        |    -91     |
+|  400 m   |    -89     |     -137      |       -130       |    -134    |
+|  450 m   |    -129    |     -205      |       -184       |    -188    |
+|  500 m   |    -178    |     -294      |       -251       |    -254    |
+
+As a check on the math, here are the calculated velocities next to what ShotMarker reported:
+
+| Projectile       | Distance | Calculated | ShotMarker |
+|:-----------------|:--------:|:----------:|:----------:|
+| 75gr V-MAX       |  200 m   |  2254 fps  |  2238 fps  |
+| 75gr Speer HP    |  200 m   |  1896 fps  |  1909 fps  |
+| 80gr Barnes TTSX |  100 m   |  2212 fps  |  2109 fps  |
+| 80gr Barnes TTSX |  300 m   |  1741 fps  |  1721 fps  |
+| 90gr ELD-X       |  100 m   |  2153 fps  |  2089 fps  |
+
+The 200 m and 300 m velocities are within about 20 fps. At 100 m the Barnes and the ELD-X were slower than calculated,
+so their real drop may be more than shown. There are no recorded velocities past 300 m to check against, so the numbers
+out there are the least certain.
+
 ### 75gr Projectiles
 
 It seems that 75gr is a good weight for target shooting (and probably varminting as well). These projectiles seat nicely
@@ -146,6 +190,10 @@ can see the results in the following screenshots:
 There are a lot of numbers there, but to me the important one is the mean radius. It was interesting that the mean
 radius of the Speer wasn't much worse than the V-MAX, and that the Speer had a slightly better overall group size.
 
+![Calculated drop for the 75gr Hornady V-MAX: 34 cm low at 300 m and 178 cm low at 500 m with a 50 m zero](drop-75gr-hornady-vmax.png)
+
+![Calculated drop for the 75gr Speer HP: 50 cm low at 300 m and 294 cm low at 500 m with a 50 m zero](drop-75gr-speer-hp.png)
+
 ### 80gr Barnes TTSX
 
 |                                       100 m                                       |                                       300 m                                       |
@@ -153,11 +201,15 @@ radius of the Speer wasn't much worse than the V-MAX, and that the Speer had a s
 |                    ![80gr Barnes TTSX at 100 m](80grBarnes.png)                    |                 ![80gr Barnes TTSX at 300 m](80grBarnes-300m.png)                  |
 | At 100 m, ShotMarker reported a velocity of 2109 fps, about 790 ft-lbs of energy. | At 300 m, ShotMarker reported a velocity of 1721 fps, about 526 ft-lbs of energy. |
 
+![Calculated drop for the 80gr Barnes TTSX: 54 cm low at 300 m and 251 cm low at 500 m with a 50 m zero](drop-80gr-barnes-ttsx.png)
+
 ### 90gr Hornady ELD-X
 
 ![90gr Hornady ELD-X](90gr-HornadyELDX-24_2grBLC2.png)
 
 At about 100 m, ShotMarker reported a velocity of 2089 fps, about 872 ft-lbs of energy.
+
+![Calculated drop for the 90gr Hornady ELD-X: 57 cm low at 300 m and 254 cm low at 500 m with a 50 m zero](drop-90gr-hornady-eldx.png)
 
 ## Is 6x45mm suitable for hunting in Alberta?
 
