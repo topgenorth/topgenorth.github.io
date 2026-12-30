@@ -146,7 +146,8 @@ charts as a starting point and confirm them at the range before relying on them.
   [G7 0.202](https://www.hornady.com/bc) for the ELD-X. Speer's product page lists 0.234 for its bullet, but the 0.192
   in its load data is a much better match for the velocity I recorded at 200 m.
 
-The table shows the bullet path relative to the line of sight, in centimetres. Negative numbers are low.
+The table shows the bullet path relative to the line of sight, in centimetres. Negative numbers are low. The charts
+show the same numbers in MOA and MRAD as well.
 
 | Distance | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
 |:--------:|:----------:|:-------------:|:----------------:|:----------:|
