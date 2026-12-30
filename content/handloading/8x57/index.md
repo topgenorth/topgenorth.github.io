@@ -73,4 +73,4 @@ Finally, I would trim the brass to the SAAMI spec for 8mm Mauser, and then debur
 
 ![8mm Mauser cartridge with SAAMI dimensions](saami-8mm-mauser.svg)
 
-Afterwards, I had the brass [annealed](http://www.massreloading.com/annealing.html). This is necessary because the steps involved with reforming and resizing the brass will result in it being "work-hardened". This means that the brass has become brittle and hard as a result of the forces being used to reshape it. The case necks will quickly crack due to the pressure generated when the cartridge is fired.
+Afterwards, I had the brass [annealed](https://massgunownership.com/reloading/annealing.html). This is necessary because the steps involved with reforming and resizing the brass will result in it being "work-hardened". This means that the brass has become brittle and hard as a result of the forces being used to reshape it. The case necks will quickly crack due to the pressure generated when the cartridge is fired.
