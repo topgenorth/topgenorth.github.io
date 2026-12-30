@@ -20,49 +20,50 @@ description: "An overview of the 6x45mm cartridge, including its history, charac
 ## What is it?
 
 The 6x45mm is a wildcat cartridge that was developed by necking up the standard
-.223 Remington / 5.56x45mm case to accept 6 mm (.243") diameter bullets. While never standardized by SAAMI in the United
-States, it was officially standardized in Europe by the CIP as the **6 x 45**.
+.223 Remington / 5.56x45mm case to accept 6 mm (.243") diameter bullets. It has never been standardized by SAAMI in the
+United States.
 
 ## History
 
 The cartridge originated around 1965, shortly after the commercial introduction of the .223 Remington and the U.S.
 military adoption of the 5.56x45mm cartridge. Benchrest shooters and hunters sought to enhance the ballistic efficiency
 and terminal performance of the compact .223 case by loading heavier 6 mm projectiles. It became popular during the late
-1960s and 1970s, particularly in benchrest shooting, because it has mild recoil, low powder consumption, extended barrel
+1960s and 1970s, particularly in benchrest shooting, because of its mild recoil, low powder consumption, extended barrel
 life, and accuracy.
+
+## Dimensions
+
+For the curious, here are the case dimensions for 6x45mm.
+
+![6x45mm case dimensions](6x45mm.png)
 
 ## Why did I pick 6x45mm?
 
-In my case, I was attracted to the 6x45mm in about 2020. For those outside Canada, that is when the federal government
-decided to ban the AR-15 rifle and anything it deemed to be a variant of the AR-15. Shortly after the ban happened, I
-had
-a bunch of AR-15 parts that I moved over to
-an [MRA Renegade](https://mapleridgearmoury.com/renegade/mra-renegade-receiver-kit-223-wylde-300-blk/) receiver kit.
-This is a straight pull receiver kit that has a fair bit of compatibility with the AR-15. IMHO, it's a good deal if you
-have the parts and you still want to put them to use.
+I was first attracted to the 6x45mm in about 2020. For those outside Canada, that is when the federal government decided
+to ban the AR-15 rifle and anything it deemed to be a variant of the AR-15. Shortly after the ban, I moved a bunch of
+AR-15 parts over to an
+[MRA Renegade](https://mapleridgearmoury.com/renegade/mra-renegade-receiver-kit-223-wylde-300-blk/) receiver kit. This is
+a straight-pull receiver kit that has a fair bit of compatibility with the AR-15. IMHO, it's a good deal if you have the
+parts and you still want to put them to use.
 
-I feel confident in saying that this rifle shoots somewhere between 2 and 3 MOA groups.
-
-I was first experimenting with 6.5 Grendel, but had consistent and recurrent failure to extract issues. One thing about
-straight pull actions is that they don't provide as much primary extraction to help pull the brass out of the
-chamber. I've read about some cases where MRA Renegades run fine in 6.5 Grendel. Maybe the chamber in my barrel has some
-issues (although I did get the chamber polished by a gunsmith)? Regardless, in my case 6.5 Grendel didn't work very well, so I needed an
-alternative
+I first experimented with 6.5 Grendel, but had recurring failure-to-extract issues. One thing about straight-pull
+actions is that they don't provide as much primary extraction to help pull the brass out of the chamber. I've read about
+some cases where MRA Renegades run fine in 6.5 Grendel. Maybe the chamber in my barrel has some issues (although I did
+get the chamber polished by a gunsmith)? Regardless, 6.5 Grendel didn't work very well for me, so I needed an alternative
 and was considering 300 Blackout.
 
 It was at this point that someone suggested 6x45mm. It met the legal requirement of a cartridge larger than 0.24" in
-diameter for hunting (note that as of 2025 Alberta changed the regulations to allow .223 Remington for hunting). I
-happened to luck out and find a
-6x45mm barrel. It's pretty simple to switch from .223 to 6x45mm &ndash; just run the .223 Remington brass through a
-6x45mm
-full-length sizing die. No need to reform or trim the brass, and it's not that stressful on the case neck. Redding
-sells [dies](https://redding-reloading.com/die_finder/6mm-223-remington-6mm-x-45-conventional-dies/).
+diameter for hunting (note that as of 2025, Alberta changed the regulations to allow .223 Remington for hunting). I
+lucked out and found a 6x45mm barrel. It's pretty simple to switch from .223 Remington to 6x45mm &ndash; just run the .223
+Remington brass through a 6x45mm full-length sizing die. There's no need to trim the brass or do any other forming, and
+it's not that stressful on the case neck. Redding sells
+[dies](https://redding-reloading.com/die_finder/6mm-223-remington-6mm-x-45-conventional-dies/).
 
 ## Reloading for 6x45mm
 
-All of my experience with handloading 6x45 is in the context of rifles based on (or adjacent to) the AR-15 platform.
-This means that the cartridge overall length (COAL) can't be much longer than 2.26" to fit in a STANAG magazine. Using a
-bolt action rifle would allow more options with longer and heavier projectiles. 
+All of my experience with handloading 6x45mm is in the context of rifles based on (or adjacent to) the AR-15 platform.
+This means that the cartridge overall length (COAL) can't be much longer than 2.260" to fit in a STANAG magazine. Using a
+bolt-action rifle would allow more options with longer and heavier projectiles.
 
 Load data can be found with a bit of Google-fu. One could also probably just start with .223 Remington load data.
 QuickLoad and Gordon's Reloading Tool are your friends when it comes to working up the powder charge.
@@ -70,38 +71,40 @@ QuickLoad and Gordon's Reloading Tool are your friends when it comes to working 
 General observations:
 
 * I did have a problem with the seating stem in the Redding dies deforming the projectile and leaving a ring. I
-  contacted Redding about
-  this, and they sent me a replacement stem which works wonderfully.
+  contacted Redding about this, and they sent me a replacement stem, which works wonderfully.
 * Most powders that work for .223 Remington will work for 6x45mm. I've found
-  that [IMR 8208 XBR](https://shop.hodgdon.com/imr-8208-xbr/) or [BL-C (2)](https://shop.hodgdon.com/hodgdon-bl-c-2/)
+  that [IMR 8208 XBR](https://shop.hodgdon.com/imr-8208-xbr/) or [BL-C(2)](https://shop.hodgdon.com/hodgdon-bl-c-2/)
   seem to work the best.
 * It seems that 75gr projectiles work the best for me, particularly
-  the [75gr Hornady V-MAX](https://www.hornady.com/bullets/rifle/6mm-243-75-gr-v-max#!/), which are also easy to find
+  the [75gr Hornady V-MAX](https://www.hornady.com/bullets/rifle/6mm-243-75-gr-v-max#!/), which is also easy to find
   where I live. I achieved similar accuracy with
   the [75gr Speer HP Varminter (part #1205)](https://www.speer.com/bullets/rifle-bullets/varmint-hollow-point-bullet/19-1205.html).
 * The [Barnes 80gr TTSX](https://barnesbullets.com/0-243-6mm-ttsx-80-gr-bt/) seems like the best projectile for hunting
-  white-tail deer.
+  white-tailed deer.
 * [Berger 87gr VLD hunting bullets](https://bergerbullets.com/product/6-mm-87-grain-very-low-drag-vld-hunting/) did not
-  seat very well at all. Do not recommend.
+  seat very well at all. I do not recommend them.
 * [90gr Hornady ELD-X](https://www.hornady.com/bullets/rifle/6mm-.243-90-gr-eld-x#!/) also seemed promising as a hunting
   bullet for this cartridge.
-* Bullets much heavier than 90gr seem problematic when it comes to seating with the COAL limitation of 2.260" for a
-  STANAG magazine. It is my opinion that in a bolt action rifle, one could take advantage of the longer COAL to load these heavier bullets.
+* Bullets much heavier than 90gr seem problematic when it comes to seating with the 2.260" COAL limit of a
+  STANAG magazine. In my opinion, a bolt-action rifle could take advantage of a longer COAL to load these heavier
+  bullets.
 
 For the curious, I'm loading on a Dillon 550 press. I don't have high confidence that the Dillon powder drop is super
 consistent, but I think it's good enough for hunting ammo.
-![6x45-reloading.jpg](6x45-reloading.jpg)
+
+![Loading 6x45mm on a Dillon 550 press](6x45-reloading.jpg)
 
 ## Load Data
 
 Here are some quick notes on my load data. This worked for me, in my rifle. If you do use my load data, then you do so
-at your own risk. I'm just sharing what I do; I'm not suggesting that this is what you should do. The COAL of these
-loads was all constrained by the magazine size to 2.260".
+at your own risk. I'm just sharing what I do; I'm not suggesting that this is what you should do. All of these loads were
+limited by the magazine to a COAL of 2.260".
 
-With my rifle (an MRA Renegade), I can expect a mean radius of about 0.27 milliradians (which works out to 0.93MOA), regardless
-of the load.
+I feel confident in saying that my rifle (the MRA Renegade) shoots somewhere between 2 and 3 MOA groups. I can expect a
+mean radius (the average distance of the shots from the centre of the group) of about 0.27 mil, which works out to
+0.93 MOA, regardless of the load. My preferred loads are in bold.
 
-| Projectile Name                                                                                                 | Powder Name  | Weight (grains) | Velocity (fps) | Mean Radius | Notes                   |
+| Projectile Name                                                                                                 | Powder Name  | Charge (grains) | Velocity (fps) | Mean Radius | Notes                   |
 |:----------------------------------------------------------------------------------------------------------------|:-------------|:---------------:|:--------------:|:-----------:|:------------------------|
 | [62gr Barnes Varmint Grenade](https://barnesbullets.com/0-243-6mm-varmint-grenade-fb/)                          | BL-C(2)      |      26.0       |      2949      |             |                         |
 |                                                                                                                 | IMR 8208 XBR |      26.4       |      2960      |             |                         |
@@ -119,73 +122,64 @@ of the load.
 
 ### 75gr Projectiles
 
-It seems that 75gr is a good weight for target shooting (and probably varminting as well). It seats nicely and is
-relatively inexpensive. The Hornady V-MAX is also pretty
-easy for me to find. I happened upon a bunch of Speer HP projectiles, so I thought I would
-compare them. I loaded up 30 rounds of each and shot them at 200 m on ShotMarker. You can see the
-results in the following screenshots:
+It seems that 75gr is a good weight for target shooting (and probably varminting as well). These projectiles seat nicely
+and are relatively inexpensive. The Hornady V-MAX is also pretty easy for me to find. I happened upon a bunch of Speer HP
+projectiles, so I thought I would compare them. I loaded up 30 rounds of each and shot them at 200 m on ShotMarker. You
+can see the results in the following screenshots:
 
 |                                  75gr Hornady V-MAX                                  |                                   75gr Speer HP                                    |
 |:------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------:|
 |        ![75gr Hornady VMAX, 27_3gr BL-C(2)](75grHornadyVMAX-27_3grBLC2-2.jpg)        |           ![75gr Speer HP, 27_3gr BL-C(2)](75grSpeerHP-27_3grBLC2-2.jpg)           |
-| At 200m, ShotMarker reported a velocity of 2238 fps. This is 834 foot-lbs of energy. | At 200m, ShotMarker reported a velocity of 1909 fps, about 607 foot-lbs of energy. |
+| At 200 m, ShotMarker reported a velocity of 2238 fps, about 834 ft-lbs of energy. | At 200 m, ShotMarker reported a velocity of 1909 fps, about 607 ft-lbs of energy. |
 
-There are a lot of numbers there, but to me the important one is the mean radius. It was interesting to me that the mean
-radius on the Speer wasn't much worse than the V-MAX, and that the Speer had a slightly better overall group size.
+There are a lot of numbers there, but to me the important one is the mean radius. It was interesting that the mean
+radius of the Speer wasn't much worse than the V-MAX, and that the Speer had a slightly better overall group size.
 
 ### 80gr Barnes TTSX
 
-|                   100m                   |                    300m                     |
-|:----------------------------------------:|:-------------------------------------------:|
-|    ![80grBarnes.png](80grBarnes.png)     | ![80grBarnes-300m.png](80grBarnes-300m.png) |
-| At 100m, we have 790 foot-lbs of energy. |           526 foot-lbs of energy.           |
+|                                       100 m                                       |                                       300 m                                       |
+|:---------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------:|
+|                    ![80gr Barnes TTSX at 100 m](80grBarnes.png)                    |                 ![80gr Barnes TTSX at 300 m](80grBarnes-300m.png)                  |
+| At 100 m, ShotMarker reported a velocity of 2109 fps, about 790 ft-lbs of energy. | At 300 m, ShotMarker reported a velocity of 1721 fps, about 526 ft-lbs of energy. |
 
 ### 90gr Hornady ELD-X
 
-![90gr-HornadyELDX.png](90gr-HornadyELDX-27_2grBLC2.png)
+![90gr Hornady ELD-X](90gr-HornadyELDX-24_2grBLC2.png)
 
-This is 872 foot-lbs of energy.
+At about 100 m, ShotMarker reported a velocity of 2089 fps, about 872 ft-lbs of energy.
 
-## Dimensions
+## Is 6x45mm suitable for hunting in Alberta?
 
-For the curious, here are the case dimensions for 6x45.
+I'm sure that this will create some debate: is the 6x45mm suitable for hunting?
 
-![6x45 case dimensions](6x45mm.png)
+The "common wisdom" is that one should have 1000 ft-lbs of energy on target for a white-tailed deer. Let's take that at
+face value. This requirement isn't much of a problem for the usual hunting cartridges in North America, which typically
+have a diameter greater than 0.24". It's with the smaller cartridges that things become interesting.
 
-## Is 6x45 suitable for hunting in Alberta?
-
-I'm sure that this will create some discussion/debate: is the 6x45 suitable for hunting?
-
-The "common wisdom" is that one should have 1000 foot-lbs of
-energy on target for a white-tail deer. Let's take that at face value. This requirement isn't much of a problem for the
-typical hunting cartridges used in North America,
-which typically have a diameter of greater than 0.24". It's for these small cartridges that things become interesting.
-
-From a regulatory perspective, starting in 2025, Alberta now allows hunting white-tail deer with .223 Remington with the
-following guidelines:
+From a regulatory perspective, Alberta has allowed hunting white-tailed deer with .223 Remington since 2025. I came
+across the following guidelines on Facebook, but I don't have an official source for them:
 
 * Recommended grain weight: 62 &ndash; 77 grains
-* Distance guideline: Inside 225 meters
+* Distance guideline: Inside 225 m
 * Critical focus: Precise shot placement (heart/lung) for an ethical kill.
 
-Let's do a bit of "back of napkin" math on .223 Remington. Let's assume a 77gr .223 projectile travels about 2790 fps,
-generating about 1330 foot-lbs of energy at the muzzle. A very rough estimate (depending on the ballistic coefficient)
-is that the projectile will drop below 1000 ft-lbs somewhere just
-past 200m. Based on the Alberta guidelines, this implies that shot placement is much more crucial than energy. I'm sure
-that bullet design is equally important &ndash; if the projectile doesn't expand well, then it's not going to be
-very effective.
+Let's do a bit of "back of the napkin" math on .223 Remington. Assume that a 77gr .223 projectile leaves the muzzle at
+about 2790 fps, generating about 1330 ft-lbs of energy. A very rough estimate (depending on the ballistic coefficient) is
+that the projectile will drop below 1000 ft-lbs somewhere just past 200 m. Based on those guidelines, this implies
+that shot placement is much more crucial than energy. I'm sure that bullet design is equally important &ndash; if the
+projectile doesn't expand well, then it's not going to be very effective.
 
-It seems to me that if .223 Remington is okay, then 6x45 should be as well. Because it's a wildcat, there isn't any
-commercially loaded ammo to compare against. Let's take a look at the velocities that I
-shared above. I'm not going to show the math, but here are some rough numbers.
+It seems to me that if .223 Remington is okay, then 6x45mm should be as well. Because it's a wildcat, there isn't any
+commercially loaded ammo to compare against, so let's take a look at the velocities that I shared above. I'm not going to
+show the math, but here are some rough numbers.
 
-If we consider the 90gr Hornady ELD-X, it has < 1000 ft-lbs of energy somewhere around 100 m. Hornady suggests that the
-projectile should be traveling at least 1600 fps to reliably expand. At about 300 m, the projectile will be moving at
-about 1689 fps with about 570 foot-lbs of energy.
+The 90gr Hornady ELD-X will drop below 1000 ft-lbs of energy somewhere before 100 m. Hornady suggests that the projectile
+should be travelling at least 1600 fps to reliably expand. At 300 m, the projectile will be moving at about 1689 fps with
+about 570 ft-lbs of energy.
 
 The 80gr Barnes TTSX will drop below 1000 ft-lbs of energy somewhere before 100 m. Barnes recommends a velocity of about
 1900 fps for reliable expansion. Going by the ShotMarker velocities above, the projectile will drop below that somewhere
-around 200 m. At 300 m, it is moving at about 1721 fps with 526 foot-lbs of energy.
+around 200 m. At 300 m, it is moving at about 1721 fps with about 526 ft-lbs of energy.
 
 Based on these numbers, I'd feel comfortable using the 80gr Barnes TTSX for hunting inside of about 200 m. The 90gr
 Hornady ELD-X seems doable as well.
