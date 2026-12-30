@@ -25,11 +25,30 @@ United States.
 
 ## History
 
-The cartridge originated around 1965, shortly after the commercial introduction of the .223 Remington and the U.S.
-military adoption of the 5.56x45mm cartridge. Benchrest shooters and hunters sought to enhance the ballistic efficiency
-and terminal performance of the compact .223 case by loading heavier 6 mm projectiles. It became popular during the late
-1960s and 1970s, particularly in benchrest shooting, because of its mild recoil, low powder consumption, extended barrel
-life, and accuracy.
+The 6x45mm (also known as the 6mm-223) is one of the oldest wildcats based on the .223 Remington. It dates back to
+[around 1965](https://gundigest.com/more/classic-guns/a-history-of-ar-cartridges), not long after the .223 Remington
+itself showed up. Nobody seems to know for certain
+[who was the first](https://www.handloadermagazine.com/wildcat-cartridges-33) to neck up the .223 Remington case. The
+appeal was simple: 6 mm bullets are heavier and hold on to their velocity better than .224" bullets, while the small case
+keeps the recoil mild and the powder charge low.
+
+Benchrest shooters were early fans. In 1973 Jim Stekl, who managed Remington's custom shop, used a 6x45mm to set a
+200-yard aggregate record of
+[.3069](https://www.varmintriflesandcartridges.com/6x45mm) in the Sporter class of the International Benchrest Shooters.
+The cartridge also found some followers in
+[National Match competition](https://www.firearmsnews.com/editorial/6x45mm-the-original-6mm-ar15-cartridge/565166). Its
+time at the top of benchrest didn't last. The 6mm PPC arrived in 1975, and it and the 6mm BR soon took over.
+
+Hunters kept the 6x45mm going after that. It stayed popular with varmint hunters, and it
+[developed a following in South Africa](https://www.handloadermagazine.com/6x45mm) for small antelope such as duiker,
+impala, and springbok. Kimber and Cooper both chambered bolt-action rifles for it. It also suits the AR-15, since
+all that's needed is a new barrel; the .223 Remington bolt and magazines still work. Factory ammunition has always been
+scarce, but Black Hills Ammunition did
+[start selling some in about 2010](https://www.thefirearmblog.com/blog/2010/01/21/6x45mm-makes-a-comeback/).
+
+One thing to watch for when researching this cartridge is the
+[6x45mm SAW](https://en.wikipedia.org/wiki/6%C3%9745mm_SAW). That was an experimental U.S. Army machine gun cartridge from
+the early 1970s. Despite the name, it used a fatter case and is not the same cartridge.
 
 ## Dimensions
 
@@ -169,7 +188,7 @@ that the projectile will drop below 1000 ft-lbs somewhere just past 200 m. Based
 that shot placement is much more crucial than energy. I'm sure that bullet design is equally important &ndash; if the
 projectile doesn't expand well, then it's not going to be very effective.
 
-It seems to me that if .223 Remington is okay, then 6x45mm should be as well. Because it's a wildcat, there isn't any
+It seems to me that if .223 Remington is okay, then 6x45mm should be as well. Because it's a wildcat, there isn't much
 commercially loaded ammo to compare against, so let's take a look at the velocities that I shared above. I'm not going to
 show the math, but here are some rough numbers.
 
