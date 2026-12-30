@@ -48,3 +48,4 @@ Repository guidelines and operational instructions for autonomous agents working
 - **Build Verification**: Ensure all changes pass `hugo build --gc --minify` without template errors, missing dependencies, or invalid front matter.
 - **Preserve Configuration Integrity**: When editing `hugo.toml`, maintain existing menu structures, parameter hierarchies, and widget configurations.
 - **Maintain Naming Conventions**: Use lowercase and kebab-case for file and directory names.
+- **Never delete the `gh-pages` branch**: This applies to every cleanup, even when asked to delete all branches.
