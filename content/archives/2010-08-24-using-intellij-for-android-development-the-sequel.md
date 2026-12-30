@@ -9,7 +9,7 @@ title: "Using IntelliJ for Android Development â\x80\x93 the Sequel"
 type: post -
 ---
 
-A while ago, I posted a blog article about [using IntelliJ for Android development](http://www.opgenorth.net/2009/06/19/using-intellij-for-android-development-2/).  Given that was a year ago, and one version of IntelliJ later, I thought I would do a follow up post.  Long story short (and to sound like a TV commercial):  I liked IntelliJ IDEA 9 so much, I bought a license.
+A while ago, I posted a blog article about [using IntelliJ for Android development](/archives/2009-06-19-using-intellij-for-android-development-2/).  Given that was a year ago, and one version of IntelliJ later, I thought I would do a follow up post.  Long story short (and to sound like a TV commercial):  I liked IntelliJ IDEA 9 so much, I bought a license.
 
 Since I blogged last year, the Android plug-in for IntelliJ has really matured.  I guess the only draw back to it is that you only get the Android plug-in when you buy the Unlimited Edition of IntelliJ – it’s not in the Community Edition.  Here are some general comments/thoughts/observations of mine:
 
