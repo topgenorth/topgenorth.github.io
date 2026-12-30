@@ -48,7 +48,7 @@ From left to right:
 The first step is to collect the necessary materials and tools. In my case I gathered up the following:
 
 * A bunch of .270 Winchester brass, donated to me by a fellow at the range who had the foresight to collect his brass and the generosity to give it to me.
-* [Lee Precision Resizing Lube](https://www.cabelas.ca/product/3565/lee-resizing-lubricant).
+* [Lee Precision Resizing Lube](https://www.leeprecision.com/resizing-lube-1-tube).
 * [Redding Form and Trim Die, Part #83159](https://redding-reloading.com/product/trim-dies/). RCBS also makes a trim die. Some people will just run their brass through a full length resizing die. In this case, I opted to use a reforming die.
 * Hacksaw.
 * 8mm Mauser full length resizing die.
