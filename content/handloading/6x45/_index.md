@@ -17,14 +17,6 @@ description: "An overview of the 6x45mm cartridge, including its history, charac
 
 {{< gitinfo >}}
 
-## What is it?
-
-The 6x45mm is a wildcat cartridge that was developed by necking up the standard
-.223 Remington / 5.56x45mm case to accept 6 mm (.243") diameter bullets. It has never been standardized by SAAMI in the
-United States.
-
-## History
-
 The 6x45mm (also known as the 6mm-223) is one of the oldest wildcats based on the .223 Remington. It dates back to
 [around 1965](https://gundigest.com/more/classic-guns/a-history-of-ar-cartridges), not long after the .223 Remington
 itself showed up. Nobody seems to know for certain
