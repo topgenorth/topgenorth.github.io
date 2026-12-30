@@ -33,8 +33,8 @@ appeal was simple: 6 mm bullets are heavier and hold on to their velocity better
 keeps the recoil mild and the powder charge low.
 
 Benchrest shooters were early fans. In 1973 Jim Stekl, who managed Remington's custom shop, used a 6x45mm to set a
-200-yard aggregate record of
-[.3069](https://www.varmintriflesandcartridges.com/6x45mm) in the Sporter class of the International Benchrest Shooters.
+200-yard aggregate record in the Sporter class of the International Benchrest Shooters. The record was
+[.3069 MOA](https://www.varmintriflesandcartridges.com/6x45mm), an average group of about 0.64 inches at 200 yards.
 The cartridge also found some followers in
 [National Match competition](https://www.firearmsnews.com/editorial/6x45mm-the-original-6mm-ar15-cartridge/565166). Its
 time at the top of benchrest didn't last. The 6mm PPC arrived in 1975, and it and the 6mm BR soon took over.
