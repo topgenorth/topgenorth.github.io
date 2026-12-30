@@ -136,11 +136,11 @@ mean radius (the average distance of the shots from the centre of the group) of 
 This chart compares the drop of four of these loads. The drop is calculated, not measured, so treat it as a starting
 point and confirm it at the range before relying on it.
 
-![Calculated drop for four 6x45mm loads with a 50 m zero. At 500 m the 75gr V-MAX is 178 cm low, the 80gr Barnes TTSX 251 cm, the 90gr ELD-X 254 cm, and the 75gr Speer HP 294 cm](drop-chart.png)
+![Calculated drop for four 6x45mm loads with a 175 m zero. At 500 m the 75gr V-MAX is 173 cm low, the 90gr ELD-X 231 cm, the 80gr Barnes TTSX 233 cm, and the 75gr Speer HP 283 cm](drop-chart.png)
 
 The assumptions are:
 
-* A 50 m zero, with the sight 2.5" above the bore.
+* A 175 m zero, with the sight 2.5" above the bore.
 * Air at 10 °C and 760 m of elevation.
 * The muzzle velocities from the table above. For the Barnes, that is the 23.0 gr IMR 8208 XBR load.
 * Published ballistic coefficients (BC): [G1 0.330](https://www.powdervalley.com/product/hornady-243-6mm-75-gr-vmax-100)
@@ -156,46 +156,46 @@ The tables show the bullet path relative to the line of sight. Negative numbers 
 
 | Distance | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
 |:--------:|:----------:|:-------------:|:----------------:|:----------:|
-|   50 m   |     0      |       0       |        0         |     0      |
-|  100 m   |     3      |       2       |        2         |     1      |
-|  150 m   |     1      |       0       |        -2        |     -3     |
-|  200 m   |     -5     |       -9      |       -12        |    -14     |
-|  250 m   |    -17     |      -25      |       -29        |    -32     |
-|  300 m   |    -34     |      -50      |       -54        |    -57     |
-|  350 m   |    -58     |      -87      |       -87        |    -91     |
-|  400 m   |    -89     |      -137     |       -130       |    -134    |
-|  450 m   |    -129    |      -205     |       -184       |    -188    |
-|  500 m   |    -178    |      -294     |       -251       |    -254    |
+|   50 m   |     0      |       1       |        2         |     2      |
+|  100 m   |     3      |       4       |        5         |     6      |
+|  150 m   |     2      |       3       |        3         |     3      |
+|  200 m   |     -4     |       -5      |        -5        |     -5     |
+|  250 m   |    -15     |      -20      |       -20        |    -21     |
+|  300 m   |    -31     |      -44      |       -42        |    -44     |
+|  350 m   |    -55     |      -79      |       -74        |    -75     |
+|  400 m   |    -86     |      -128     |       -115       |    -116    |
+|  450 m   |    -125    |      -195     |       -167       |    -168    |
+|  500 m   |    -173    |      -283     |       -233       |    -231    |
 
 **MOA**
 
 | Distance | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
 |:--------:|:----------:|:-------------:|:----------------:|:----------:|
-|   50 m   |    0.0     |      0.0      |       0.0        |    0.0     |
-|  100 m   |    0.9     |      0.8      |       0.5        |    0.4     |
-|  150 m   |    0.2     |      -0.1     |       -0.5       |    -0.8    |
-|  200 m   |    -0.9    |      -1.6     |       -2.1       |    -2.4    |
-|  250 m   |    -2.3    |      -3.4     |       -4.0       |    -4.4    |
-|  300 m   |    -3.9    |      -5.8     |       -6.1       |    -6.6    |
-|  350 m   |    -5.7    |      -8.5     |       -8.5       |    -9.0    |
-|  400 m   |    -7.6    |     -11.8     |      -11.2       |   -11.6    |
-|  450 m   |    -9.8    |     -15.7     |      -14.1       |   -14.4    |
-|  500 m   |   -12.2    |     -20.2     |      -17.3       |   -17.4    |
+|   50 m   |    0.3     |      0.8      |       1.3        |    1.6     |
+|  100 m   |    1.2     |      1.5      |       1.8        |    2.0     |
+|  150 m   |    0.5     |      0.7      |       0.7        |    0.8     |
+|  200 m   |    -0.6    |      -0.8     |       -0.8       |    -0.9    |
+|  250 m   |    -2.0    |      -2.7     |       -2.7       |    -2.8    |
+|  300 m   |    -3.6    |      -5.0     |       -4.9       |    -5.0    |
+|  350 m   |    -5.4    |      -7.8     |       -7.2       |    -7.4    |
+|  400 m   |    -7.4    |     -11.0     |       -9.9       |   -10.0    |
+|  450 m   |    -9.5    |     -14.9     |      -12.8       |   -12.8    |
+|  500 m   |   -11.9    |     -19.5     |      -16.0       |   -15.9    |
 
 **MRAD**
 
 | Distance | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
 |:--------:|:----------:|:-------------:|:----------------:|:----------:|
-|   50 m   |    0.0     |      0.0      |       0.0        |    0.0     |
-|  100 m   |    0.3     |      0.2      |       0.2        |    0.1     |
-|  150 m   |    0.1     |      0.0      |       -0.2       |    -0.2    |
-|  200 m   |    -0.3    |      -0.5     |       -0.6       |    -0.7    |
-|  250 m   |    -0.7    |      -1.0     |       -1.2       |    -1.3    |
-|  300 m   |    -1.1    |      -1.7     |       -1.8       |    -1.9    |
-|  350 m   |    -1.6    |      -2.5     |       -2.5       |    -2.6    |
-|  400 m   |    -2.2    |      -3.4     |       -3.2       |    -3.4    |
-|  450 m   |    -2.9    |      -4.6     |       -4.1       |    -4.2    |
-|  500 m   |    -3.6    |      -5.9     |       -5.0       |    -5.1    |
+|   50 m   |    0.1     |      0.2      |       0.4        |    0.5     |
+|  100 m   |    0.3     |      0.4      |       0.5        |    0.6     |
+|  150 m   |    0.2     |      0.2      |       0.2        |    0.2     |
+|  200 m   |    -0.2    |      -0.2     |       -0.2       |    -0.3    |
+|  250 m   |    -0.6    |      -0.8     |       -0.8       |    -0.8    |
+|  300 m   |    -1.0    |      -1.5     |       -1.4       |    -1.5    |
+|  350 m   |    -1.6    |      -2.3     |       -2.1       |    -2.1    |
+|  400 m   |    -2.1    |      -3.2     |       -2.9       |    -2.9    |
+|  450 m   |    -2.8    |      -4.3     |       -3.7       |    -3.7    |
+|  500 m   |    -3.5    |      -5.7     |       -4.7       |    -4.6    |
 
 As a check on the math, here are the calculated velocities next to what ShotMarker reported:
 
