@@ -90,3 +90,8 @@ theme = ["Mainroad"]
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
+
+# Resolve images stored beside a post to full addresses, so they also work in list-page summaries
+[markup]
+  [markup.goldmark.renderHooks.image]
+    useEmbedded = 'always'

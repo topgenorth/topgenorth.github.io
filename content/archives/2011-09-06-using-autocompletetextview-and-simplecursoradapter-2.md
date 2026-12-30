@@ -11,11 +11,7 @@ type: post
 
 I have a simple little pet project (for Android), and one of the things I wanted to do was to to have a text field that would show me previous values as I typed in the text box (see screenshot below). Of course, this control is already a part of the Android SDK - it's our good friend the [AutoCompleteTextView](http://developer.android.com/reference/android/widget/AutoCompleteTextView.html).
 
-![](http://www.opgenorth.net/wp-content/uploads/2011/09/AutoCompleteTextView.png)
-
 To populate the drop-down, I have an SQLite table called vehicle_descriptions, which looks something like the screenshot below. What I want is for a given vehicle (a value derived from another control on my Activity) to show me the value of the description column in the table.
-
-![](http://www.opgenorth.net/wp-content/uploads/2011/09/vehicle_descriptions_table.png)
 
 At first I started out by sub-classing [CursorAdapter](http://developer.android.com/reference/android/widget/CursorAdapter.html), but that just seemed to be a bit to heavy. What I had worked, but it seemed like there should be a simpler way to do this. [CursorAdapter](http://developer.android.com/reference/android/widget/CursorAdapter.html) is probably a better choice for more elaborate requirements (maybe displaying images or doing some calculations), but in this case it struck me as overkill - I just wanted to do a simple lookup against a table. Turns out I was right - the easy way is to just use a [SimpleCursorAdapter](http://developer.android.com/reference/android/widget/SimpleCursorAdapter.html).
 

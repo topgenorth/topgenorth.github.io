@@ -1,0 +1,15 @@
+{{- /* Overrides the theme, which builds tag URLs from the raw tag text. That breaks on tags like "C#" and on tags whose case differs between posts. */ -}}
+{{- with .GetTerms "tags" }}
+<div class="post__tags tags clearfix">
+	{{ partial "svg/tag.svg" (dict "class" "tags__badge") }}
+	<ul class="tags__list">
+		{{- range . }}
+		<li class="tags__item">
+			<a class="tags__link btn" href="{{ .RelPermalink }}" rel="tag">
+				{{- .LinkTitle -}}
+			</a>
+		</li>
+		{{- end }}
+	</ul>
+</div>
+{{- end }}
