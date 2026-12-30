@@ -237,6 +237,33 @@ distance that each mark works out to with a 175 m zero.
   [Vortex's AR-BDC reticle manual](https://www.opticsplanet.com/i/pdf/opplanet-vortex-strike-eagle-1-6x24-ar-bdc-reticle-moa-se-1624-1-pdf.pdf).
 * These are aiming points, not suggested hunting distances.
 
+### Holds with a Vortex Spitfire 3x
+
+Here are the same loads with a first-generation Vortex Spitfire 3x prism scope. It has the EBR-556B reticle, which
+Vortex designed around a 55gr .223 Remington load. These distances also assume a 175 m zero.
+
+![EBR-556B hold distances for four 6x45mm loads with a 175 m zero, as listed in the table below](spitfire-holds.png)
+
+| Mark                                    | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
+|:----------------------------------------|:----------:|:-------------:|:----------------:|:----------:|
+| Top tip of the vertical line (3.8 MOA high) |  never |     never     |      never       |   never    |
+| Main crosshair                          |   175 m    |     175 m     |      175 m       |   175 m    |
+| 1st mark (4.4 MOA)                      |   325 m    |     290 m     |      290 m       |   285 m    |
+| 2nd mark (8 MOA)                        |   415 m    |     355 m     |      365 m       |   360 m    |
+| 3rd mark (12.5 MOA)                     |   510 m    |     420 m     |      445 m       |   445 m    |
+| Top of the thick lower post (35 MOA)    |   830 m    |     635 m     |      730 m       |   740 m    |
+
+* The distances are calculated with the same assumptions as the drop chart, including a sight 2.5" above the bore, and
+  rounded to the nearest 5 m. Confirm them at the range.
+* The top tip doesn't line up with any distance. With a 175 m zero, none of these bullets get more than about 2.1 MOA
+  above the line of sight.
+* The distances for the lower post are rough. By then the bullets have slowed to near or below the speed of sound, where
+  this kind of calculation is least reliable.
+* The Spitfire has a fixed 3x magnification, so the marks don't change with a zoom setting.
+* The positions of the marks come from
+  [Vortex's manual](https://www.opticsplanet.com/i/pdf/opplanet-vortex-spitfire-3x-prism-scope-web-manual-pdf.pdf).
+* These are aiming points, not suggested hunting distances.
+
 ### 75gr Projectiles
 
 It seems that 75gr is a good weight for target shooting (and probably varminting as well). These projectiles seat nicely
