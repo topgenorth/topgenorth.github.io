@@ -1,5 +1,5 @@
 ---
-alias:
+aliases:
   - /posts/6x45-load-data/
 date: '2026-10-23T08:29:55-07:00'
 status: publish

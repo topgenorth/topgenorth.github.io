@@ -9,7 +9,7 @@ title: "Using IntelliJ for Android Development â\x80\x93 the Sequel"
 type: post -
 ---
 
-A while ago, I posted a blog article about [using IntelliJ for Android development](http://www.opgenorth.net/2009/06/19/using-intellij-for-android-development-2/).  Given that was a year ago, and one version of IntelliJ later, I thought I would do a follow up post.  Long story short (and to sound like a TV commercial):  I liked IntelliJ IDEA 9 so much, I bought a license.
+A while ago, I posted a blog article about [using IntelliJ for Android development](/archives/2009-06-19-using-intellij-for-android-development-2/).  Given that was a year ago, and one version of IntelliJ later, I thought I would do a follow up post.  Long story short (and to sound like a TV commercial):  I liked IntelliJ IDEA 9 so much, I bought a license.
 
 Since I blogged last year, the Android plug-in for IntelliJ has really matured.  I guess the only draw back to it is that you only get the Android plug-in when you buy the Unlimited Edition of IntelliJ – it’s not in the Community Edition.  Here are some general comments/thoughts/observations of mine:
 
@@ -17,7 +17,7 @@ Since I blogged last year, the Android plug-in for IntelliJ has really matured.�
 - I like the fact that, as a Resharper junkie, IntelliJ seems very natural to me to use.  The keyboard mappings are not 100% between IntelliJ and Resharper, but that is merely semantics. I find that within about 30 minutes or so I’ve recovered from the differences and that I don’t suffer to much of a penalty switching between the two.
 - I’m a bit more structured when it comes to deplopyment.  I don’t like how IntelliJ wraps all the deployment magic for me.  Don’t get me wrong – it’s handy as all hell for development and getting an APK on my phone real quick.  For production level stuff though, I’m finding that Rake more than handles what I need done.
 
-Of course, with [Monodroid](http://www.monodroid.net/) now in a closed beta and looming in the future, perhaps IntelliJ will be redundant to me?  Can I actually just write my Android applications in C# and forget about Java? As [Monodroid](http://www.monodroid.net/) is in a closed beta, I can’t really comment much about it at this point in time.  I think I can say, without the [Mono](www.go-mono.com) gods smiting me from above with hail, thunder, and lightening, that I’m cautiously optimistic that Monodroid will be appealing to those who want to target mobile devices.
+Of course, with [Monodroid](http://www.monodroid.net/) now in a closed beta and looming in the future, perhaps IntelliJ will be redundant to me?  Can I actually just write my Android applications in C# and forget about Java? As [Monodroid](http://www.monodroid.net/) is in a closed beta, I can’t really comment much about it at this point in time.  I think I can say, without the [Mono](http://www.go-mono.com) gods smiting me from above with hail, thunder, and lightening, that I’m cautiously optimistic that Monodroid will be appealing to those who want to target mobile devices.
 
 So, over-all impression: 
 

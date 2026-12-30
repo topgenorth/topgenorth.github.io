@@ -9,7 +9,7 @@ title: Getting Started Coding for my Android Dev Phone 1
 type: post 
 ---
 
-Figured I was due to spend some time setting up a Linux VM and learning how to program my Android Dev Phone 1.  [Eclipse](http://www.eclipse.org) is what is recommended, so I thought I’d give that a try first.  So, with the help of [Suse Studio](www.susestudio.com), I quick built myself a VM with Java 1.6 (*Aside:  I love Suse Studio, I can provision a VM in minutes*).  I figured it would be pretty straight forward.  The docs on the Android Developer site for [installing ADT plug-in](http://developer.android.com/guide/developing/tools/adt.html#installingplugin) seem pretty straight forward and simple, and I remember Eclipse having a very rich ecosystem of plug-ins that were easy to install (something I wish Visual Studio had – hint, hint Microsoft).
+Figured I was due to spend some time setting up a Linux VM and learning how to program my Android Dev Phone 1.  [Eclipse](http://www.eclipse.org) is what is recommended, so I thought I’d give that a try first.  So, with the help of [Suse Studio](http://www.susestudio.com), I quick built myself a VM with Java 1.6 (*Aside:  I love Suse Studio, I can provision a VM in minutes*).  I figured it would be pretty straight forward.  The docs on the Android Developer site for [installing ADT plug-in](http://developer.android.com/guide/developing/tools/adt.html#installingplugin) seem pretty straight forward and simple, and I remember Eclipse having a very rich ecosystem of plug-ins that were easy to install (something I wish Visual Studio had – hint, hint Microsoft).
 
 However, I ran into some hiccups with the provided documentation.
 
