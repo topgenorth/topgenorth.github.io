@@ -21,7 +21,7 @@ The solution to the scarcity of 8mm Mauser is to hand load your own ammunition. 
 
 Projectiles are becoming hard to find as well. Almost Prohibited searches many Canadian retailers at once, so [this search for 8mm Mauser (0.323" diameter) projectiles](https://almostprohibited.ca/search/?query=8mm+.323&category=other) is a good place to start looking.
 
-![8mm Mauser cartridges](01.png)
+![8mm Mauser cartridges](01.jpg)
 
 One option available to the hand loader is to reform brass from another cartridge to 8mm Mauser. Note that while I'm talking about 8mm Mauser, these principles can apply to pretty much any cartridge; for example, reforming .223 brass to 300BLK.
 
@@ -31,7 +31,7 @@ Forming brass isn't as bad as it sounds. Brass is a soft metal, and can be easil
 
 This picture shows the brass and reloading dies that I use to reform:
 
-![Reforming .270 Winchester to 8mm Mauser](05.png)
+![Reforming .270 Winchester to 8mm Mauser](05.jpg)
 
 From left to right:
 
