@@ -13,13 +13,13 @@ layout: single
 sidebar: false
 ---
 
-The 8mm Mauser (7.92x57mm) round, in its current incarnation, has been around since 1903. It is an improvement of the original 7.92x57mm cartridge that was developed in 1888 by Peter Paul Mauser. Arguably, 8mm Mauser has been one of the world's most popular cartridges, having seen significant military and civilian use over the past 100+ years. It also influenced the design of many of today's cartridges, such as the .30-06.
+The 8mm Mauser (7.92x57mm) round, in its current incarnation, has been around since 1903. It is an improvement of the original 7.92x57mm cartridge that was developed in 1888 by the German Rifle Testing Commission (_Gewehr-Prüfungskommission_). Arguably, 8mm Mauser has been one of the world's most popular cartridges, having seen significant military and civilian use over the past 100+ years. It also influenced the design of many of today's cartridges, such as the .30-06.
 
 Finding good 8mm Mauser ammunition (in Canada at least) is becoming harder. The glut of military surplus rifles and ammunition for this cartridge is long over, and there are more modern cartridges which have gained a significant following.
 
-The solution to the scarcity of 8mm Mauser is to hand load your own ammunition. Generally speaking, all of the components necessary for reloading 8mm Mauser are common enough that a competent hand loader need not worry about having a supply of 8mm Mauser on hand.
+The solution to the scarcity of 8mm Mauser is to hand load your own ammunition. The catch is that the components are getting scarce too (in Canada at least). Brass is very hard to find: there isn't much left behind at the range by those who do shoot this cartridge, and buying commercial brass can be expensive.
 
-Lately this seems to have changed (in Canada at least). The availability of 8mm Mauser brass seems to be drying up &ndash; it's hard to find on the range (leftover by those who do shoot this cartridge), and buying commercial brass can be expensive.
+Projectiles are becoming hard to find as well. Almost Prohibited searches many Canadian retailers at once, so [this search for 8mm Mauser (0.323" diameter) projectiles](https://almostprohibited.ca/search/?query=8mm+.323&category=other) is a good place to start looking.
 
 ![8mm Mauser cartridges](01.png)
 
@@ -74,5 +74,3 @@ Finally, I would trim the brass to the SAAMI spec for 8mm Mauser, and then debur
 ![SAAMI spec for 8mm Mauser](02.png)
 
 Afterwards, I had the brass [annealed](http://www.massreloading.com/annealing.html). This is necessary because the steps involved with reforming and resizing the brass will result in it being "work-hardened". This means that the brass has become brittle and hard as a result of the forces being used to reshape it. The case necks will quickly crack due to the pressure generated when the cartridge is fired.
-
-At this point, I have prepped brass, ready for the process of being primed, charged with gunpowder, and being topped off with a projectile.
