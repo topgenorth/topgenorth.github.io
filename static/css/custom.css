@@ -62,3 +62,16 @@
     display: block;
   }
 }
+
+/* Images inside the side-by-side shortcode: next to each other, stacked on a phone */
+.side-by-side p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.side-by-side img {
+  flex: 1 1 320px;
+  min-width: 0;
+  max-width: 100%;
+}
