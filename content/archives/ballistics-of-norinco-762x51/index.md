@@ -13,7 +13,7 @@ title: Ballistics of Norinco 7.62x51
 ---
 
 
-After an amateur attempt at trying to calculate the [BC of the Norinco 7.62x39mm](/posts/ballistics-of-norinco-762x39/) ammunition, I thought I would do the same thing with Norinco's 7.62x51mm ammo. As one would expect, this stuff is fairly inexpensive as well, running around $0.50/round. I don't think this is "precision ammo", but it works well enough in my rifle.
+After an amateur attempt at trying to calculate the [BC of the Norinco 7.62x39mm](/archives/ballistics-of-norinco-762x39/) ammunition, I thought I would do the same thing with Norinco's 7.62x51mm ammo. As one would expect, this stuff is fairly inexpensive as well, running around $0.50/round. I don't think this is "precision ammo", but it works well enough in my rifle.
 
 ![](Norc76251.jpg)
 

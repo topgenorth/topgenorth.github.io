@@ -38,7 +38,7 @@ Repository guidelines and operational instructions for autonomous agents working
   - Section index pages use `_index.md` or leaf bundles with `index.md`.
 - **Front Matter**:
   - Standard YAML (`---`) or TOML (`+++`) front matter matching archetype conventions (`archetypes/default.md`).
-  - Standard fields: `title`, `date`, `draft` (`true` while in progress), `categories`, `tags`, and optional `alias` for URL migrations/redirects.
+  - Standard fields: `title`, `date`, `draft` (`true` while in progress), `categories`, `tags`, and optional `aliases` for URL migrations/redirects.
 - **Static Assets** (`static/`):
   - Static media (images, stylesheets, favicons) placed in `static/` or page bundles.
   - Referenced in markdown relative to the static root (e.g., `images/...` or `assets/...`).

@@ -9,7 +9,7 @@ title: WIND Mobile and my Nexus One
 type: post 
 ---
 
-Just recently I switch my mobile carrier from Rogers to [WIND Mobile](../../www.windmobile.ca "WIND mobile"). Their [Holiday Miracle plan](http://www2.windmobile.ca/en/Pages/unlimitedtalktextdata.aspx "Holiday Miracle Plan") was just to good to pass up - even paying the penalty to break my Rogers contract I will still save money in the long run. Anyway, once the number got transferred over, I didn't have a 3G connection, even after selecting the WIND Home APN.  After a bit of google, it seems that what I had to do is to setup an APN.  In case I can't find it later, here are the APN settings:
+Just recently I switch my mobile carrier from Rogers to [WIND Mobile](http://www.windmobile.ca "WIND mobile"). Their [Holiday Miracle plan](http://www2.windmobile.ca/en/Pages/unlimitedtalktextdata.aspx "Holiday Miracle Plan") was just to good to pass up - even paying the penalty to break my Rogers contract I will still save money in the long run. Anyway, once the number got transferred over, I didn't have a 3G connection, even after selecting the WIND Home APN.  After a bit of google, it seems that what I had to do is to setup an APN.  In case I can't find it later, here are the APN settings:
 
 |                     |                          |
 |---------------------|--------------------------|
