@@ -69,8 +69,8 @@ After performing this rough cut on each piece of brass, I'd lower the ram, take 
 
 After reforming and making the rough cut, I pressed the brass through my full length resizing die. I didn't find it necessary to lube the case a second time. Note that if there are excessive burrs on the mouth of the case, the full length sizer may mangle the piece of brass.
 
-Finally, I would trim the brass to the SAAMI spec for 8mm Mauser, and then deburr it again. It is recommended to trim the case to 2.230", and the maximum length of the case must not exceed 2.240". This diagram shows the SAAMI spec for 7.92x57mm (dimensions are in millimetres):
+Finally, I would trim the brass to the SAAMI spec for 8mm Mauser, and then deburr it again. It is recommended to trim the case to 2.230", and the maximum length of the case must not exceed 2.240" ([SAAMI drawing, page 55](https://saami.org/wp-content/uploads/2026/04/SAAMI-Z299.4-CFR-2025-Centerfire-Rifle-Approved-2-10-2025-2026-04-27.pdf#page=68)). This diagram shows the European [C.I.P. spec](https://bobp.cip-bobp.org/uploads/tdcc/tab-i/8-x-57-is-fr.pdf) for 7.92x57mm (dimensions are in millimetres), which allows a slightly longer case of 57.00 mm, or 2.244":
 
-![SAAMI spec for 8mm Mauser](02.png)
+![C.I.P. spec for 8mm Mauser](02.png)
 
 Afterwards, I had the brass [annealed](http://www.massreloading.com/annealing.html). This is necessary because the steps involved with reforming and resizing the brass will result in it being "work-hardened". This means that the brass has become brittle and hard as a result of the forces being used to reshape it. The case necks will quickly crack due to the pressure generated when the cartridge is fired.
