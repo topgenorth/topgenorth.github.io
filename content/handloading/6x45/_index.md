@@ -131,6 +131,148 @@ mean radius (the average distance of the shots from the centre of the group) of 
 | [95gr Nosler Partition](https://www.nosler.com/6mm-95gr-partition-50ct.html)                                    | BL-C(2)      |      25.2       |      2330      |             |                         |
 |                                                                                                                 | BL-C(2)      |      26.5       |      2435      |             |                         |
 
+### Drop chart
+
+This chart compares the drop of four of these loads. The drop is calculated, not measured, so treat it as a starting
+point and confirm it at the range before relying on it.
+
+![Calculated drop for four 6x45mm loads with a 175 m zero. At 500 m the 75gr V-MAX is 173 cm low, the 90gr ELD-X 231 cm, the 80gr Barnes TTSX 233 cm, and the 75gr Speer HP 283 cm](drop-chart.png)
+
+The assumptions are:
+
+* A 175 m zero, with the sight 2.5" above the bore.
+* Air at 10 °C and 760 m of elevation.
+* The muzzle velocities from the table above. For the Barnes, that is the 23.0 gr IMR 8208 XBR load.
+* Published ballistic coefficients (BC): [G1 0.330](https://www.powdervalley.com/product/hornady-243-6mm-75-gr-vmax-100)
+  for the V-MAX,
+  [G1 0.192](https://reloadingdata.speer.com/downloads/speer/reloading-pdfs/rifle/6mm_Creedmoor_75.pdf) for the Speer,
+  [G1 0.331](https://budgetshootersupply.ca/product/barnes-6mm-243-80gr-lead-free-ttsx-bullets-50bx/) for the Barnes, and
+  [G7 0.202](https://www.hornady.com/bc) for the ELD-X. Speer's product page lists 0.234 for its bullet, but the 0.192
+  in its load data is a much better match for the velocity I recorded at 200 m.
+
+The tables show the bullet path relative to the line of sight. Negative numbers are low.
+
+**Centimetres**
+
+| Distance | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
+|:--------:|:----------:|:-------------:|:----------------:|:----------:|
+|   50 m   |     0      |       1       |        2         |     2      |
+|  100 m   |     3      |       4       |        5         |     6      |
+|  150 m   |     2      |       3       |        3         |     3      |
+|  200 m   |     -4     |       -5      |        -5        |     -5     |
+|  250 m   |    -15     |      -20      |       -20        |    -21     |
+|  300 m   |    -31     |      -44      |       -42        |    -44     |
+|  350 m   |    -55     |      -79      |       -74        |    -75     |
+|  400 m   |    -86     |      -128     |       -115       |    -116    |
+|  450 m   |    -125    |      -195     |       -167       |    -168    |
+|  500 m   |    -173    |      -283     |       -233       |    -231    |
+
+**MOA**
+
+| Distance | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
+|:--------:|:----------:|:-------------:|:----------------:|:----------:|
+|   50 m   |    0.3     |      0.8      |       1.3        |    1.6     |
+|  100 m   |    1.2     |      1.5      |       1.8        |    2.0     |
+|  150 m   |    0.5     |      0.7      |       0.7        |    0.8     |
+|  200 m   |    -0.6    |      -0.8     |       -0.8       |    -0.9    |
+|  250 m   |    -2.0    |      -2.7     |       -2.7       |    -2.8    |
+|  300 m   |    -3.6    |      -5.0     |       -4.9       |    -5.0    |
+|  350 m   |    -5.4    |      -7.8     |       -7.2       |    -7.4    |
+|  400 m   |    -7.4    |     -11.0     |       -9.9       |   -10.0    |
+|  450 m   |    -9.5    |     -14.9     |      -12.8       |   -12.8    |
+|  500 m   |   -11.9    |     -19.5     |      -16.0       |   -15.9    |
+
+**MRAD**
+
+| Distance | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
+|:--------:|:----------:|:-------------:|:----------------:|:----------:|
+|   50 m   |    0.1     |      0.2      |       0.4        |    0.5     |
+|  100 m   |    0.3     |      0.4      |       0.5        |    0.6     |
+|  150 m   |    0.2     |      0.2      |       0.2        |    0.2     |
+|  200 m   |    -0.2    |      -0.2     |       -0.2       |    -0.3    |
+|  250 m   |    -0.6    |      -0.8     |       -0.8       |    -0.8    |
+|  300 m   |    -1.0    |      -1.5     |       -1.4       |    -1.5    |
+|  350 m   |    -1.6    |      -2.3     |       -2.1       |    -2.1    |
+|  400 m   |    -2.1    |      -3.2     |       -2.9       |    -2.9    |
+|  450 m   |    -2.8    |      -4.3     |       -3.7       |    -3.7    |
+|  500 m   |    -3.5    |      -5.7     |       -4.7       |    -4.6    |
+
+As a check on the math, here are the calculated velocities next to what ShotMarker reported:
+
+| Projectile       | Distance | Calculated | ShotMarker |
+|:-----------------|:--------:|:----------:|:----------:|
+| 75gr V-MAX       |  200 m   |  2254 fps  |  2238 fps  |
+| 75gr Speer HP    |  200 m   |  1896 fps  |  1909 fps  |
+| 80gr Barnes TTSX |  100 m   |  2212 fps  |  2109 fps  |
+| 80gr Barnes TTSX |  300 m   |  1741 fps  |  1721 fps  |
+| 90gr ELD-X       |  100 m   |  2153 fps  |  2089 fps  |
+
+The 200 m and 300 m velocities are within about 20 fps. At 100 m the Barnes and the ELD-X were slower than calculated,
+so their real drop may be more than shown. There are no recorded velocities past 300 m to check against, so the numbers
+out there are the least certain.
+
+### Holds with a Vortex Strike Eagle
+
+The scope on this rifle is a Vortex Strike Eagle 1-6x24 with the AR-BDC (bullet drop compensating) reticle. The marks on
+it are laid out for .223 Remington, so they don't fall at even distances with 6x45mm. This diagram shows the
+distance that each mark works out to with a 175 m zero.
+
+![AR-BDC hold distances for four 6x45mm loads with a 175 m zero, as listed in the table below](bdc-holds.png)
+
+| Mark                                 | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
+|:-------------------------------------|:----------:|:-------------:|:----------------:|:----------:|
+| Top tip of the bar (1 MOA high)      | 70 and 120 m | 55 and 135 m | 45 and 140 m  | 40 and 145 m |
+| Main crosshair                       |   175 m    |     175 m     |      175 m       |   175 m    |
+| 1st mark (2.4 MOA)                   |   265 m    |     245 m     |      240 m       |   240 m    |
+| 2nd mark (5.6 MOA)                   |   355 m    |     310 m     |      315 m       |   315 m    |
+| 3rd mark (9.5 MOA)                   |   450 m    |     380 m     |      395 m       |   390 m    |
+| 4th mark, bottom tip (14.6 MOA)      |   550 m    |     445 m     |      480 m       |   480 m    |
+
+* The distances are calculated with the same assumptions as the drop chart and rounded to the nearest 5 m. Confirm them
+  at the range.
+* The top tip has two distances because the bullet rises through that height and later falls back through it. In between,
+  it is slightly higher than the tip.
+* The marks only match these distances at 6x, because the reticle is in the second focal plane.
+* The positions of the marks come from
+  [Vortex's AR-BDC reticle manual](https://www.opticsplanet.com/i/pdf/opplanet-vortex-strike-eagle-1-6x24-ar-bdc-reticle-moa-se-1624-1-pdf.pdf).
+* These are aiming points, not suggested hunting distances.
+
+### Holds with a Vortex Spitfire 3x
+
+Here are the same loads with a first-generation Vortex Spitfire 3x prism scope. It has the EBR-556B reticle, which
+Vortex designed around a 55gr .223 Remington load. These distances also assume a 175 m zero.
+
+![EBR-556B hold distances for four 6x45mm loads with a 175 m zero, as listed in the table below](spitfire-holds.png)
+
+| Mark                                    | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
+|:----------------------------------------|:----------:|:-------------:|:----------------:|:----------:|
+| Top tip of the vertical line (3.8 MOA high) |  never |     never     |      never       |   never    |
+| Main crosshair                          |   175 m    |     175 m     |      175 m       |   175 m    |
+| 1st mark (4.4 MOA)                      |   325 m    |     290 m     |      290 m       |   285 m    |
+| 2nd mark (8 MOA)                        |   415 m    |     355 m     |      365 m       |   360 m    |
+| 3rd mark (12.5 MOA)                     |   510 m    |     420 m     |      445 m       |   445 m    |
+| Top of the thick lower post (35 MOA)    |   830 m    |     635 m     |      730 m       |   740 m    |
+
+Closer than the zero, the bullets hit a bit above the crosshair, partway up the vertical line. The close-up in the diagram
+shows where:
+
+| Point of impact | 75gr V-MAX | 75gr Speer HP | 80gr Barnes TTSX | 90gr ELD-X |
+|:----------------|:----------:|:-------------:|:----------------:|:----------:|
+| At 50 m         | 0.3 MOA high | 0.8 MOA high | 1.3 MOA high   | 1.6 MOA high |
+| At 100 m        | 1.2 MOA high | 1.5 MOA high | 1.8 MOA high   | 2.0 MOA high |
+
+* The distances are calculated with the same assumptions as the drop chart, including a sight 2.5" above the bore, and
+  rounded to the nearest 5 m. Confirm them at the range.
+* The 50 m impacts depend the most on the height of the sight. If it sits 2.8" above the bore, they are about 0.4 MOA lower.
+* The top tip doesn't line up with any distance. With a 175 m zero, none of these bullets get more than about 2.1 MOA
+  above the line of sight.
+* The distances for the lower post are rough. By then the bullets have slowed to near or below the speed of sound, where
+  this kind of calculation is least reliable.
+* The Spitfire has a fixed 3x magnification, so the marks don't change with a zoom setting.
+* The positions of the marks come from
+  [Vortex's manual](https://www.opticsplanet.com/i/pdf/opplanet-vortex-spitfire-3x-prism-scope-web-manual-pdf.pdf).
+* These are aiming points, not suggested hunting distances.
+
 ### 75gr Projectiles
 
 It seems that 75gr is a good weight for target shooting (and probably varminting as well). These projectiles seat nicely
