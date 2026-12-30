@@ -59,11 +59,11 @@ The first step is to collect the necessary materials and tools. In my case I gat
 
 Once I had everything, it was necessary to prep the brass. I tumbled it to clean it up, and then lubed each case. Next, I put the piece into my reloading press, and ran it through the reforming die. I didn't lower the ram of the reloading press immediately; I left it up:
 
-![Cartridge in the die](03.png)
+![Cartridge in the die](03.jpg)
 
 With the ram all the way up, I used my trusty hacksaw to trim away the excess material from the case:
 
-![Cutting off the excess brass](04.png)
+![Cutting off the excess brass](04.jpg)
 
 After performing this rough cut on each piece of brass, I'd lower the ram, take the brass out, and quickly inspect the mouth of the case to make sure there weren't any significant burrs around the mouth of the cartridge. Any burrs should be removed before proceeding to the next step.
 
