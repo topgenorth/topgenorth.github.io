@@ -20,8 +20,8 @@ description: "An overview of the 6x45mm cartridge, including its history, charac
 ## What is it?
 
 The 6x45mm is a wildcat cartridge that was developed by necking up the standard
-.223 Remington / 5.56x45mm case to accept 6 mm (.243") diameter bullets. While never standardized by SAAMI in the United
-States, it was officially standardized in Europe by the CIP as the **6 x 45**.
+.223 Remington / 5.56x45mm case to accept 6 mm (.243") diameter bullets. It has never been standardized by SAAMI in the
+United States.
 
 ## History
 
@@ -102,7 +102,7 @@ limited by the magazine to a COAL of 2.260".
 
 I feel confident in saying that my rifle (the MRA Renegade) shoots somewhere between 2 and 3 MOA groups. I can expect a
 mean radius (the average distance of the shots from the centre of the group) of about 0.27 mil, which works out to
-0.93 MOA, regardless of the load.
+0.93 MOA, regardless of the load. My preferred loads are in bold.
 
 | Projectile Name                                                                                                 | Powder Name  | Charge (grains) | Velocity (fps) | Mean Radius | Notes                   |
 |:----------------------------------------------------------------------------------------------------------------|:-------------|:---------------:|:--------------:|:-----------:|:------------------------|
@@ -146,7 +146,7 @@ radius of the Speer wasn't much worse than the V-MAX, and that the Speer had a s
 
 ![90gr Hornady ELD-X](90gr-HornadyELDX-27_2grBLC2.png)
 
-ShotMarker reported a velocity of 2089 fps, about 872 ft-lbs of energy.
+At about 100 m, ShotMarker reported a velocity of 2089 fps, about 872 ft-lbs of energy.
 
 ## Is 6x45mm suitable for hunting in Alberta?
 
@@ -156,8 +156,8 @@ The "common wisdom" is that one should have 1000 ft-lbs of energy on target for 
 face value. This requirement isn't much of a problem for the usual hunting cartridges in North America, which typically
 have a diameter greater than 0.24". It's with the smaller cartridges that things become interesting.
 
-From a regulatory perspective, Alberta has allowed hunting white-tailed deer with .223 Remington since 2025, with the
-following guidelines:
+From a regulatory perspective, Alberta has allowed hunting white-tailed deer with .223 Remington since 2025. I came
+across the following guidelines on Facebook, but I don't have an official source for them:
 
 * Recommended grain weight: 62 &ndash; 77 grains
 * Distance guideline: Inside 225 m
@@ -165,7 +165,7 @@ following guidelines:
 
 Let's do a bit of "back of the napkin" math on .223 Remington. Assume that a 77gr .223 projectile leaves the muzzle at
 about 2790 fps, generating about 1330 ft-lbs of energy. A very rough estimate (depending on the ballistic coefficient) is
-that the projectile will drop below 1000 ft-lbs somewhere just past 200 m. Based on the Alberta guidelines, this implies
+that the projectile will drop below 1000 ft-lbs somewhere just past 200 m. Based on those guidelines, this implies
 that shot placement is much more crucial than energy. I'm sure that bullet design is equally important &ndash; if the
 projectile doesn't expand well, then it's not going to be very effective.
 
@@ -173,7 +173,7 @@ It seems to me that if .223 Remington is okay, then 6x45mm should be as well. Be
 commercially loaded ammo to compare against, so let's take a look at the velocities that I shared above. I'm not going to
 show the math, but here are some rough numbers.
 
-The 90gr Hornady ELD-X will drop below 1000 ft-lbs of energy somewhere around 100 m. Hornady suggests that the projectile
+The 90gr Hornady ELD-X will drop below 1000 ft-lbs of energy somewhere before 100 m. Hornady suggests that the projectile
 should be travelling at least 1600 fps to reliably expand. At 300 m, the projectile will be moving at about 1689 fps with
 about 570 ft-lbs of energy.
 
