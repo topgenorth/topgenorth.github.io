@@ -10,14 +10,16 @@ categories:
 tags:
   - reloading
   - 6x45
+  - hunting
 sidebar: false
+description: "An overview of the 6x45mm cartridge, including its history, characteristics, reloading experience, and hunting applications."
 ---
 
 {{< gitinfo >}}
 
 ## What is it?
 
-The 6x45mm is a wildcat cartridge created by necking up the standard
+The 6x45mm is a wildcat cartridge that was developed by necking up the standard
 .223 Remington / 5.56x45mm case to accept 6 mm (.243") diameter bullets. While never standardized by SAAMI in the United
 States, it was officially standardized in Europe by the CIP as the **6 x 45**.
 
@@ -42,9 +44,9 @@ have the parts and you still want to put them to use.
 I feel confident in saying that this rifle shoots somewhere between 2 and 3 MOA groups.
 
 I was first experimenting with 6.5 Grendel, but had consistent and recurrent failure to extract issues. One thing about
-straight pull actions is that they have little in the way of primary extraction to help pull the brass out of the
+straight pull actions is that they don't provide as much primary extraction to help pull the brass out of the
 chamber. I've read about some cases where MRA Renegades run fine in 6.5 Grendel. Maybe the chamber in my barrel has some
-issues (although I did get the chamber polished by a gunsmith)? With that cartridge off the table, I needed an
+issues (although I did get the chamber polished by a gunsmith)? Regardless, in my case 6.5 Grendel didn't work very well, so I needed an
 alternative
 and was considering 300 Blackout.
 
@@ -60,7 +62,7 @@ sells [dies](https://redding-reloading.com/die_finder/6mm-223-remington-6mm-x-45
 
 All of my experience with handloading 6x45 is in the context of rifles based on (or adjacent to) the AR-15 platform.
 This means that the cartridge overall length (COAL) can't be much longer than 2.26" to fit in a STANAG magazine. Using a
-bolt action rifle would allow more options with longer and heavier projectiles.
+bolt action rifle would allow more options with longer and heavier projectiles. 
 
 Load data can be found with a bit of Google-fu. One could also probably just start with .223 Remington load data.
 QuickLoad and Gordon's Reloading Tool are your friends when it comes to working up the powder charge.
@@ -84,7 +86,7 @@ General observations:
 * [90gr Hornady ELD-X](https://www.hornady.com/bullets/rifle/6mm-.243-90-gr-eld-x#!/) also seemed promising as a hunting
   bullet for this cartridge.
 * Bullets much heavier than 90gr seem problematic when it comes to seating with the COAL limitation of 2.260" for a
-  STANAG magazine.
+  STANAG magazine. It is my opinion that in a bolt action rifle, one could take advantage of the longer COAL to load these heavier bullets.
 
 For the curious, I'm loading on a Dillon 550 press. I don't have high confidence that the Dillon powder drop is super
 consistent, but I think it's good enough for hunting ammo.
@@ -96,7 +98,7 @@ Here are some quick notes on my load data. This worked for me, in my rifle. If y
 at your own risk. I'm just sharing what I do; I'm not suggesting that this is what you should do. The COAL of these
 loads was all constrained by the magazine size to 2.260".
 
-With my rifle (an MRA Renegade), I can expect a mean radius of about 0.27 milliradians (just shy of 1 MOA), regardless
+With my rifle (an MRA Renegade), I can expect a mean radius of about 0.27 milliradians (which works out to 0.93MOA), regardless
 of the load.
 
 | Projectile Name                                                                                                 | Powder Name  | Weight (grains) | Velocity (fps) | Mean Radius | Notes                   |
